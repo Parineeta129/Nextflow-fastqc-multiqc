@@ -1,0 +1,12 @@
+# Nextflow temporary files
+work/
+.nextflow/
+.nextflow.log*
+
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*:Zone.Identifier
+
+# Backup files
+main_before_fastp.nf
